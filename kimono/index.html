@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#17231f">
+  <meta name="description" content="Kimono Sushi Bar u Sarajevo City Centru. Pretraži meni, pogledaj ponudu za dostavu i pronađi restoran na trećem spratu.">
+  <meta property="og:title" content="Kimono Sushi Bar · Sarajevo City Centar">
+  <meta property="og:description" content="Sushi, ramen i wok. Meni i upute za dolazak na treći sprat SCC-a.">
+  <meta property="og:image" content="https://amusinovic1.github.io/scc-web-demos/kimono/assets/hero.webp">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="menu-data.js" defer></script>
+  <script src="app.js" defer></script>
+  <title>Kimono Sushi Bar Sarajevo | Meni, dostava i lokacija</title>
+</head>
+<body>
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#sadrzaj" aria-label="Kimono Sushi Bar, početak"><span class="brand-circle" aria-hidden="true"></span><span>Kimono<span class="brand-subtitle">Sushi Bar</span></span></a>
+      <nav aria-label="Glavna navigacija"><a href="#meni">Meni</a><a href="#dostava">Dostava</a><a href="#posjeta">Posjeta</a></nav>
+      <a class="button header-call" href="tel:+38733733165">Pozovi <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="sadrzaj">
+    <section class="hero" aria-labelledby="naslov">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="kicker"><i></i> Sarajevo City Centar <span>·</span> 3. sprat</p>
+          <h1 id="naslov">Sushi iznad<br><em>grada.</em></h1>
+          <p>Od sushi rollova i pladnjeva za dijeljenje do ramena i jela iz woka. Pronađi svoj izbor na meniju Kimona.</p>
+          <div class="actions">
+            <a class="button button-main" href="#meni">Pogledaj meni <span aria-hidden="true">↓</span></a>
+            <a class="link" href="tel:+38733733165">Rezerviši sto <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <div class="hero-image"><img src="assets/hero.webp" alt="Kimono sushi pladanj na stolu restorana" width="600" height="900" fetchpriority="high"></div>
+          <figcaption>Sushi Bar Kimono <span>SCC, Vrbanja 1</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell favorites" aria-labelledby="favoriti">
+      <div class="section-heading">
+        <h2 id="favoriti">Izdvojeno iz menija</h2>
+        <a class="link" href="#meni">Cijela ponuda <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <a class="feature-link" href="#meni" data-dish="California Roll">
+            <img src="assets/california.webp" alt="" loading="lazy" width="640" height="640">
+            <div class="feature-body"><div><p>Maki · 10 komada</p><h3>California Roll</h3></div><span aria-hidden="true">↗</span></div>
+          </a>
+        </article>
+        <article class="feature">
+          <a class="feature-link" href="#meni" data-dish="Samurai Platter">
+            <img src="assets/samurai.webp" alt="" loading="lazy" width="640" height="427">
+            <div class="feature-body"><div><p>Sushi pladanj · 27 komada</p><h3>Samurai Platter</h3></div><span aria-hidden="true">↗</span></div>
+          </a>
+        </article>
+        <article class="feature">
+          <a class="feature-link" href="#meni" data-dish="Spicy chicken ramen">
+            <img src="assets/ramen.webp" alt="" loading="lazy" width="600" height="900">
+            <div class="feature-body"><div><p>Ramen · piletina i udon</p><h3>Spicy Chicken Ramen</h3></div><span aria-hidden="true">↗</span></div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-zone" id="meni" aria-labelledby="meni-naslov">
+      <div class="shell menu-inner">
+        <div class="section-heading menu-heading">
+          <div><p class="kicker"><i></i> Sushi Bar Kimono</p><h2 id="meni-naslov">Meni</h2></div>
+          <p>Pretraži jela ili odaberi kategoriju. Za alergene i cijene u restoranu pitaj osoblje.</p>
+        </div>
+        <div id="menu-app" hidden>
+          <div class="menu-tools">
+            <div class="searchbox">
+              <label for="pretraga" class="sr-only">Pretraži meni</label>
+              <input id="pretraga" type="search" placeholder="Pretraži jelo ili sastojak" autocomplete="off" maxlength="80">
+              <button id="clear" type="button" hidden>Obriši</button>
+            </div>
+            <div id="filters" class="filters" role="group" aria-label="Filtriraj meni po kategoriji"></div>
+          </div>
+          <div class="menu-meta"><p id="menu-status" role="status"></p><p>Cijene su iz ponude za dostavu i mogu se razlikovati u restoranu.</p></div>
+          <div id="menu-list"></div>
+        </div>
+        <p class="menu-foot" id="menu-source">Za najnovije cijene i dostupnost pogledaj <a href="https://korpa.ba/partner/sushi-bar-kimono">meni na Korpi</a>.</p>
+      </div>
+    </section>
+
+    <section class="order" id="dostava" aria-labelledby="dostava-naslov">
+      <div class="shell order-inner">
+        <div><p class="kicker"><i></i> Dostava u Sarajevu</p><h2 id="dostava-naslov">Kimono kod kuće.</h2><p>Odaberi dostavu i provjeri ponudu za svoju adresu.</p></div>
+        <div class="actions"><a class="button button-main" href="https://korpa.ba/partner/sushi-bar-kimono">Naruči preko Korpe <span aria-hidden="true">↗</span></a><a class="link" href="https://glovoapp.com/hr/ba/sarajevo/stores/kimono-sushi-bar-srv">Otvori Glovo <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="shell visit" id="posjeta" aria-labelledby="posjeta-naslov">
+      <div class="visit-copy">
+        <p class="kicker"><i></i> Posjeti Kimono</p>
+        <h2 id="posjeta-naslov">Vidimo se na<br>trećem spratu.</h2>
+        <address><strong>Sarajevo City Centar</strong><br>Vrbanja 1 · treći sprat, lokal 1</address>
+        <p>Za radno vrijeme i rezervacije nazovi restoran.</p>
+        <div class="actions">
+          <a class="button button-main" href="tel:+38733733165">033 733 165 <span aria-hidden="true">↗</span></a>
+          <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sarajevo+City+Center%2C+Vrbanja+1%2C+Sarajevo">Pokreni navigaciju <span aria-hidden="true">↗</span></a>
+        </div>
+        <details id="map" class="map"><summary>Prikaži mapu SCC-a</summary><div id="map-slot"></div><noscript><p><a href="https://www.openstreetmap.org/?mlat=43.85539&amp;mlon=18.40735#map=17/43.85539/18.40735">Otvori mapu</a></p></noscript></details>
+      </div>
+      <figure class="venue-photo"><img src="assets/sala.webp" alt="Unutrašnjost Kimono restorana, crvene stolice i postavljeni stolovi" width="600" height="400" loading="lazy"><figcaption>Kimono u SCC-u · arhivska fotografija SCC-a</figcaption></figure>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#sadrzaj" aria-label="Kimono Sushi Bar, početak"><span class="brand-circle" aria-hidden="true"></span><span>Kimono<span class="brand-subtitle">Sushi Bar</span></span></a>
+      <div class="social"><a href="https://www.instagram.com/kimono.ba/">Instagram ↗</a><a href="https://www.facebook.com/kimono.sarajevo/">Facebook ↗</a></div>
+      <p>Nezvanični demo · izvori <a href="https://scc.ba/bs/shop/79/kimono.html">SCC</a>, <a href="https://korpa.ba/partner/sushi-bar-kimono">Korpa</a> i <a href="https://glovoapp.com/hr/ba/sarajevo/stores/kimono-sushi-bar-srv">Glovo</a></p>
+    </div>
+  </footer>
+</body>
+</html>
