@@ -4,8 +4,38 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta http-equiv="refresh" content="0; url=kimono/">
-  <title>SCC — web demonstracije</title>
+  <title>SCC web demonstracije</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 1rem/1.5 system-ui, sans-serif; color: #241e1b; background: #f5eee3; }
+    main { width: min(62rem, calc(100% - 2rem)); margin-inline: auto; padding-block: clamp(2rem, 7vw, 5rem); }
+    h1 { margin: 0; font: 500 clamp(2.65rem, 7vw, 5.1rem)/1 Georgia, serif; letter-spacing: -.055em; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%,19rem),1fr)); gap: 1rem; margin-top: 1.8rem; }
+    article { min-width: 0; background: #fffbf3; border: 1px solid #d8cbba; }
+    article img { display: block; width: 100%; height: auto; aspect-ratio: 1.68; object-fit: cover; }
+    article:first-child img { object-position: center 65%; }
+    .item { padding: 1rem; }
+    h2,p { margin: 0; }
+    h2 { font: 500 clamp(1.55rem, 3vw, 2rem)/1.1 Georgia, serif; }
+    p { margin-top: .4rem; color: #62584e; }
+    .actions { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-top: .6rem; }
+    a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; color: #6f2c29; text-underline-offset: .2em; }
+    :focus-visible { outline: 3px solid #9f4236; outline-offset: 4px; }
+  </style>
 </head>
-<body><main><h1>SCC web demonstracije</h1><a href="kimono/">Otvori Kimono Sushi Bar</a></main></body>
+<body>
+  <main>
+    <h1>SCC web demonstracije</h1>
+    <div class="cards">
+      <article>
+        <img src="kimono/assets/hero.webp" alt="" width="600" height="900">
+        <div class="item"><h2>Kimono Sushi Bar</h2><p>Treći sprat</p><div class="actions"><a href="kimono/">Otvori Kimono</a><a href="kimono/qr.png">Kimono QR</a></div></div>
+      </article>
+      <article>
+        <img src="stretto/assets/hero.webp" alt="" width="600" height="399">
+        <div class="item"><h2>Stretto Caffe &amp; Restaurant</h2><p>Prizemlje</p><div class="actions"><a href="stretto/">Otvori Stretto</a><a href="stretto/qr.png">Stretto QR</a></div></div>
+      </article>
+    </div>
+  </main>
+</body>
 </html>

@@ -1,9 +1,10 @@
 # SCC web demonstracije
 
-Demo stranice za poslovnice u Sarajevo City Centru. Svaki projekt ima vlastiti direktorij i može se otvoriti direktno.
+Demo stranice za poslovnice u Sarajevo City Centru. Zajednički katalog je u korijenu, a svaka stranica ima vlastiti javni link i QR kod.
 
-- `kimono/` · Kimono Sushi Bar, treći sprat
+- [Kimono Sushi Bar](https://amusinovic1.github.io/scc-web-demos/kimono/) · treći sprat
+- [Stretto Caffe & Restaurant](https://amusinovic1.github.io/scc-web-demos/stretto/) · prizemlje
 
-GitHub Pages poslužuje statične datoteke iz korijena grane `main`. Za lokalni pregled pokreni `python -m http.server 8000` iz korijena i otvori `/kimono/`.
+GitHub Pages poslužuje statične datoteke iz grane `main`. Za lokalni pregled pokreni `python -m http.server 8000` iz korijena repozitorija.
 
-Kimono demo koristi javne podatke SCC-a i javnu ponudu za dostavu dostupnu tokom izrade 20.12.2026. Meni i cijene se uređuju u `kimono/menu-data.js`. Izvori fotografija i ponude povezani su u podnožju stranice. Potvrditi stavke, cijene u lokalu i prava na fotografije prije službene objave restorana.
+Kimono koristi javnu ponudu za dostavu. Meni i cijene se uređuju u `kimono/menu-data.js`. Stretto koristi javno dostupne fotografije štampanog menija i pojedinačne objave o ponudi. Stavke, prijevodi i cijene se uređuju u `stretto/menu-data.js`. Izvori su povezani na stranicama. Restoran prije preuzimanja demoa potvrđuje jelovnik, cijene, kontakt, radno vrijeme i prava na fotografije.
