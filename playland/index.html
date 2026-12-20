@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#eef0ff">
+  <meta name="description" content="PlayLand igraonica i dječiji rođendani u SCC-u. Pripremi upit za termin ili nas pronađi na četvrtom spratu Sarajevo City Centra.">
+  <meta property="og:title" content="PlayLand Sarajevo · Igraonica i rođendani">
+  <meta property="og:image" content="https://amusinovic1.github.io/scc-web-demos/playland/assets/igraonica.webp">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <title>PlayLand Sarajevo | Igraonica, rođendani i lokacija u SCC-u</title>
+</head>
+<body>
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#sadrzaj" aria-label="PlayLand, početak"><img src="assets/icon.png" width="42" height="42" alt=""><span>PlayLand<small>Sarajevo</small></span></a>
+      <nav aria-label="Glavna navigacija"><a href="#igraonica">Igraonica</a><a href="#rodjendani">Rođendani</a><a href="#lokacija">Lokacija</a></nav>
+      <a class="button header-phone" href="tel:+38733733090">Nazovi <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="sadrzaj">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="location-label"><span aria-hidden="true">●</span> Sarajevo City Centar · 4. sprat</p>
+          <h1 id="hero-title">Igra do<br><em>mile volje.</em></h1>
+          <p>Svrati s mališanima na igru ili dogovori dječiji rođendan u PlayLandu.</p>
+          <div class="actions"><a class="button" href="#rodjendani">Upit za rođendan <span aria-hidden="true">↗</span></a><a class="text-link" href="#igraonica">Pogledaj igraonicu <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/igraonica.webp" alt="PlayLand igraonica s mekanim podlogama, malim stolovima i prostorom za igru" width="600" height="450" fetchpriority="high">
+          <figcaption>PlayLand nakon preseljenja · fotografija SCC-a</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap play" id="igraonica" aria-labelledby="play-title">
+      <div class="section-head"><h2 id="play-title">Igra ili rođendan?</h2><a class="text-link" href="tel:+38733733090">Pitaj PlayLand <span aria-hidden="true">↗</span></a></div>
+      <div class="ways">
+        <article class="way way-play">
+          <h3>Posjeta igraonici</h3>
+          <p>Za cijenu ulaza, radno vrijeme i pravila prema uzrastu nazovi igraonicu prije dolaska.</p>
+          <a class="text-link" href="#lokacija">Gdje je PlayLand <span aria-hidden="true">↓</span></a>
+        </article>
+        <article class="way way-birthday">
+          <h3>Rođendan u PlayLandu</h3>
+          <p>Za upit pripremi okviran broj djece i željeni datum. Igraonica će ti javiti šta može organizovati i po kojoj cijeni.</p>
+          <a class="text-link" href="#rodjendani">Pripremi upit <span aria-hidden="true">↓</span></a>
+        </article>
+      </div>
+      <div class="gallery">
+        <figure><img src="assets/ulaz.webp" alt="Šareni ulazi u prostor PlayLanda u hodniku na četvrtom spratu" width="600" height="450" loading="lazy"><figcaption>Ulaz u PlayLand na četvrtom spratu</figcaption></figure>
+        <figure><img src="assets/sprat.webp" alt="Pogled na PlayLand i šarene ulaze ispod staklenog krova SCC-a" width="600" height="450" loading="lazy"><figcaption>Pogled iz atrija SCC-a</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="birthday" id="rodjendani" aria-labelledby="birthday-title">
+      <div class="wrap birthday-inner">
+        <div class="birthday-copy">
+          <p class="location-label"><span aria-hidden="true">●</span> Dječiji rođendani</p>
+          <h2 id="birthday-title">Dogovorimo proslavu.</h2>
+          <p>Složi poruku s osnovnim informacijama, pa je pošalji PlayLandu ili pitaj za termin telefonom.</p>
+          <a class="text-link" href="tel:+38733733090">033 733 090 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="form-card">
+          <form id="birthday-form" hidden>
+            <div class="form-grid">
+              <label class="date-label" for="date"><span>Željeni datum <small>(opcionalno)</small></span><input type="date" id="date" aria-describedby="date-hint"><small id="date-hint">Ostavi prazno ako je datum fleksibilan.</small></label>
+              <label>Broj djece<input type="number" id="guests" inputmode="numeric" min="1" max="999" step="1" required placeholder="npr. 12"></label>
+              <label><span>Uzrast <small>(opcionalno)</small></span><input type="text" id="age" maxlength="45" placeholder="npr. 5–7 godina"></label>
+              <label><span>Dio dana <small>(opcionalno)</small></span><select id="slot"><option value="">Svejedno</option><option>Prijepodne</option><option>Poslijepodne</option><option>Navečer</option></select></label>
+              <fieldset class="full topics"><legend>O čemu želiš pitati?</legend><div>
+                <label><input type="checkbox" name="topic" value="paketu i cijeni" checked> Paket i cijena</label>
+                <label><input type="checkbox" name="topic" value="torti i hrani"> Torta i hrana</label>
+                <label><input type="checkbox" name="topic" value="prostoru za roditelje"> Prostor za roditelje</label>
+              </div></fieldset>
+              <label class="full"><span>Napomena <small>(opcionalno)</small></span><textarea id="notes" rows="3" maxlength="350" placeholder="Npr. možemo li donijeti dekoraciju?"></textarea></label>
+            </div>
+            <button class="button" type="submit">Pripremi upit <span aria-hidden="true">↗</span></button>
+          </form>
+          <noscript><p>Za rođendanski termin nazovi <a href="tel:+38733733090">033 733 090</a> ili <a href="https://www.facebook.com/289830304529380/">otvori PlayLand na Facebooku</a>.</p></noscript>
+          <section id="draft" hidden aria-labelledby="draft-title">
+            <h3 id="draft-title" tabindex="-1">Tvoj upit za rođendan</h3>
+            <p>Kopiraj upit i zalijepi ga u poruku PlayLandu.</p>
+            <pre id="draft-text"></pre>
+            <div class="actions"><button class="button" type="button" id="copy">Kopiraj upit</button><a class="text-link" href="https://www.facebook.com/289830304529380/" target="_blank" rel="noopener noreferrer">Otvori Facebook <span aria-hidden="true">↗</span></a></div>
+            <p id="copy-status" role="status"></p>
+            <button class="edit" type="button" id="edit">Uredi upit</button>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap info" aria-labelledby="info-title">
+      <div><p class="location-label"><span aria-hidden="true">●</span> Za roditelje</p><h2 id="info-title">Prije dolaska</h2></div>
+      <div class="questions">
+        <details><summary>Gdje je igraonica u SCC-u?<span aria-hidden="true"></span></summary><p>PlayLand je na četvrtom spratu, na adresi Vrbanja 1 u Sarajevu. <a href="#lokacija">Pogledaj mapu i upute</a>.</p></details>
+        <details><summary>Koliko košta ulaz ili rođendan?<span aria-hidden="true"></span></summary><p>Za aktuelnu cijenu igre i ponudu za rođendane nazovi <a href="tel:+38733733090">033 733 090</a> ili <a href="#rodjendani">pripremi upit</a>.</p></details>
+        <details><summary>Šta pitati za proslavu?<span aria-hidden="true"></span></summary><p>Pitaj koliko traje proslava, šta je uključeno, koliko djece može doći i kako se organizuju torta, hrana i prostor za roditelje.</p></details>
+        <details><summary>Mogu li doći na igru bez rezervacije?<span aria-hidden="true"></span></summary><p>Za radno vrijeme, uslove ulaska i slobodan prostor istog dana najbolje je nazvati igraonicu prije polaska.</p></details>
+      </div>
+    </section>
+
+    <section class="visit" id="lokacija" aria-labelledby="visit-title">
+      <div class="wrap visit-inner">
+        <div>
+          <p class="location-label"><span aria-hidden="true">●</span> Vrbanja 1, Sarajevo</p>
+          <h2 id="visit-title">Vidimo se na četvrtom.</h2>
+          <address><strong>Sarajevo City Centar</strong><br>PlayLand · 4. sprat</address>
+          <div class="actions"><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sarajevo+City+Center%2C+Vrbanja+1%2C+Sarajevo">Pokreni navigaciju <span aria-hidden="true">↗</span></a><a class="text-link" href="tel:+38733733090">Nazovi igraonicu <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <details class="map" id="map"><summary>Prikaži mapu SCC-a <span aria-hidden="true"></span></summary><div id="map-slot"></div><noscript><p><a href="https://www.openstreetmap.org/?mlat=43.85539&amp;mlon=18.40735#map=17/43.85539/18.40735">Otvori mapu</a></p></noscript></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#sadrzaj" aria-label="PlayLand, početak"><img src="assets/icon.png" width="36" height="36" alt=""><span>PlayLand<small>Sarajevo</small></span></a>
+      <a href="https://www.facebook.com/289830304529380/">Facebook ↗</a>
+      <p>Nezvanični demo · <a href="https://scc.ba/bs/novosti/1010/playland_je_sada_na_4_spratu.html">SCC objava i fotografije</a></p>
+    </div>
+  </footer>
+</body>
+</html>
