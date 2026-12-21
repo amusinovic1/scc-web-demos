@@ -7,7 +7,10 @@ Demo stranice za poslovnice u Sarajevo City Centru. Zajednički katalog je u kor
 - [Mama Burgers](https://amusinovic1.github.io/scc-web-demos/mama-burgers/) · treći sprat
 - [Cheese Wheel Pasta](https://amusinovic1.github.io/scc-web-demos/cheese-wheel-pasta/) · treći sprat
 - [PlayLand](https://amusinovic1.github.io/scc-web-demos/playland/) · četvrti sprat
+- [En Studio](https://amusinovic1.github.io/scc-web-demos/en-studio/) · treći sprat
 
 GitHub Pages poslužuje statične datoteke iz grane `main`. Za lokalni pregled pokreni `python -m http.server 8000` iz korijena repozitorija.
 
 Kimono, Mama Burgers i Cheese Wheel Pasta koriste javne ponude za dostavu. Meniji i cijene se uređuju u datotekama `menu-data.js` unutar direktorija svake stranice. Stretto koristi javno dostupne fotografije štampanog menija i pojedinačne objave o ponudi. PlayLand koristi SCC objavu o preseljenju i kontakt iz adresara. Upit se priprema lokalno u pregledniku i može se kopirati u poruku. Izvori su povezani na stranicama. Poslovnica prije preuzimanja demoa potvrđuje informacije i prava na fotografije.
+
+En Studio preuzima telefon, sprat i broj lokala iz SCC adresara. Cjenovnik je u `en-studio/index.html` i odgovara javnom profilu na SrediMe, gdje je salon prikazan kao JL Studio. Rezervacije se završavaju na SrediMe. Fotografije dolaze sa SCC profila i SrediMe profila salona.
