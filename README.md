@@ -13,6 +13,7 @@ Demo stranice za poslovnice u Sarajevo City Centru. Zajednički katalog je u kor
 - [Madam’Choco](https://amusinovic1.github.io/scc-web-demos/madam-choco/) · treći sprat
 - [Kiss Kiss Coffee & Tea Bar](https://amusinovic1.github.io/scc-web-demos/kiss-kiss/) · drugi sprat
 - [Tea and Coffee Corner](https://amusinovic1.github.io/scc-web-demos/tea-coffee-corner/) · prizemlje
+- [Neki Nakit](https://amusinovic1.github.io/scc-web-demos/neki-nakit/) · prvi sprat
 
 GitHub Pages poslužuje statične datoteke iz grane `main`. Za lokalni pregled pokreni `python -m http.server 8000` iz korijena repozitorija.
 
