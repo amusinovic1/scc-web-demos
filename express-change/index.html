@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pronađite Express Change u prizemlju Sarajevo City Centra i provjerite kurs za svoj iznos prije zamjene.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Express Change — Sarajevo City Center</title>
+  <link rel="stylesheet" href="../scc-shared/fonts.css">
+  <link rel="stylesheet" href="../scc-shared/demo.css">
+  <script defer src="../scc-shared/demo.js"></script>
+  <script defer src="feature.js"></script>
+</head>
+<body class="change reverse" id="vrh">
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <header class="wrap header">
+    <a class="logo" href="#vrh">Express Change</a>
+    <nav aria-label="Glavna navigacija"><a href="#ponuda">Informacije</a><a href="#lokacija">Lokacija</a></nav>
+    <a href="tel:+38761763144" class="text-link top-phone">061 763 144 <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="sadrzaj">
+    <section class="hero-band" aria-labelledby="title">
+      <div class="wrap hero">
+        <div class="hero-copy"><p class="eyebrow">Mjenjačnica u SCC-u · Sarajevo City Center</p>
+          <h1 id="title">Mjenjačnica. <em>Tu u prizemlju.</em></h1>
+          <p class="intro">Pronađite Express Change u prizemlju Sarajevo City Centra i provjerite kurs za svoj iznos prije zamjene.</p>
+          <div class="actions"><a href="#ponuda" class="button">Pogledaj informacije <span aria-hidden="true">↓</span></a><a href="tel:+38761763144" class="text-link">Nazovi poslovnicu <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <figure class="hero-photo"><img src="assets/hero.webp" alt="Ulaz u Express Change mjenjačnicu s oznakom X" width="600" height="694" fetchpriority="high"><figcaption><span>Express Change</span><a href="#lokacija">Prizemlje · lokal 19 <span aria-hidden="true">↘</span></a></figcaption></figure>
+      </div>
+    </section>
+    <section id="ponuda" class="wrap content" aria-labelledby="board-title">
+      <div class="content-intro"><p class="eyebrow">Informacije</p><h2 id="board-title">Prije zamjene novca</h2><p>Za važeći kupovni i prodajni kurs, valutu i moguće naknade pitajte poslovnicu. Konačan iznos potvrđuje se na šalteru.</p><a href="tel:+38761763144" class="button">Nazovi poslovnicu <span aria-hidden="true">↗</span></a></div>
+      <div class="board">
+        <div class="filter" hidden><label for="search">Pretraži informacije</label><input id="search" type="search" placeholder="Upiši pojam" autocomplete="off"><div class="chips"><button type="button" data-filter="all" aria-pressed="true">Sve</button><button type="button" data-filter="grupa-1" aria-pressed="false">Kurs i naknade</button><button type="button" data-filter="grupa-2" aria-pressed="false">Posjeta poslovnici</button></div><p class="status" role="status"></p></div>
+        <p class="empty" hidden>Nema rezultata. Pokušajte drugi pojam ili odaberite Sve.</p>
+        <section class="group" id="grupa-1" data-group="grupa-1"><h3>Kurs i naknade</h3><ul><li><strong>Kupovni kurs</strong><span></span><small>Pitajte koliko KM dobijate za gotovinu u stranoj valuti</small></li><li><strong>Prodajni kurs</strong><span></span><small>Pitajte koliko KM plaćate za željenu stranu valutu</small></li><li><strong>Naknade</strong><span></span><small>Pitajte za konačan iznos nakon eventualnih naknada</small></li></ul></section><section class="group" id="grupa-2" data-group="grupa-2"><h3>Posjeta poslovnici</h3><ul><li><strong>Radno vrijeme</strong><span></span><small>SCC za mjenjačnice navodi ponedjeljak–subota od 10:00 do 22:00. Za ovu poslovnicu provjerite telefonom.</small></li><li><strong>Dostupnost valute</strong><span></span><small>Prije dolaska provjerite može li poslovnica zamijeniti traženu valutu i iznos</small></li></ul></section>
+      </div>
+    </section>
+    <section class="wrap" aria-labelledby="conversion-title" style="padding-bottom:clamp(2.5rem, 6vw, 5rem)">
+  <form class="board" id="conversion">
+    <h3 id="conversion-title">Preračunaj prema kursu sa šaltera</h3>
+    <p style="margin:.65rem 0 1rem">Unesi iznos u stranoj valuti i broj KM za jednu jedinicu te valute. Rezultat je procjena prije naknada.</p>
+    <div class="filter" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr));gap:.7rem">
+      <label for="convert-amount">Iznos u stranoj valuti<input id="convert-amount" type="text" inputmode="decimal" pattern="[0-9]+([.,][0-9]+)?" required placeholder="Npr. 50"></label>
+      <label for="convert-rate">KM za jednu jedinicu valute<input id="convert-rate" type="text" inputmode="decimal" pattern="[0-9]+([.,][0-9]+)?" required placeholder="Unesi kurs sa šaltera"></label>
+    </div>
+    <div class="actions"><button class="button" type="submit">Izračunaj</button><output id="convert-output" for="convert-amount convert-rate" aria-live="polite"></output></div>
+  </form>
+</section>
+
+    <section class="gallery wrap" aria-label="Fotografije sa SCC profila"><figure><img src="assets/gallery-1.webp" alt="Šalter Express Change poslovnice" width="600" height="422" loading="lazy"></figure></section>
+    <section class="visit-band" id="lokacija" aria-labelledby="location-title">
+      <div class="wrap visit"><div><p class="eyebrow">Lokacija</p><h2 id="location-title">Vidimo se u SCC-u.</h2><p>Vrbanja 1, Sarajevo · prizemlje · lokal 19</p>
+        <div class="actions"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Sarajevo+City+Center%2C+Vrbanja+1%2C+Sarajevo" class="button">Pokreni navigaciju <span aria-hidden="true">↗</span></a><a href="https://scc.ba/bs/scc_mapa?flr=0#scroll" class="text-link">Karta sprata <span aria-hidden="true">↗</span></a></div></div>
+        <div class="visit-info"><dl><div><dt>Poslovnica</dt><dd>Express Change</dd></div><div><dt>Telefon</dt><dd><a href="tel:+38761763144">061 763 144</a></dd></div></dl>
+          <details id="map"><summary>Prikaži mapu SCC-a <span aria-hidden="true">+</span></summary><div id="map-slot"></div><p><a href="https://www.openstreetmap.org/?mlat=43.85539&amp;mlon=18.40735#map=17/43.85539/18.40735">Otvori mapu u novom prikazu</a></p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="logo" href="#vrh">Express Change</a><div><span>Demonstracija stranice</span><a href="https://scc.ba/bs/shop/213/express_change.html">SCC adresar</a></div></footer>
+</body>
+</html>
