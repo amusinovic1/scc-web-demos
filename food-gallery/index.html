@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9efda">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Food Gallery, domaća bosanska kuhinja u Sarajevo City Centru. Dnevni meni, telefon i put do lokala na trećem spratu.">
+  <title>Food Gallery — domaća kuhinja u SCC-u</title>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/icon.png">
+  <script type="module" src="site.js"></script>
+</head>
+<body id="vrh">
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <header class="wrap header">
+    <a class="logo" href="#vrh" aria-label="Food Gallery, početak">Food<span>Gallery</span></a>
+    <nav aria-label="Glavna navigacija"><a href="#meni">Dnevni meni</a><a href="#lokacija">Lokacija</a></nav>
+    <a class="line-link header-phone" href="tel:+38761312280">061 312 280 <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="sadrzaj">
+    <section class="wrap hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">Bosanska kuhinja · Sarajevo</p>
+        <h1 id="title">Ručak.<br><span>Kao kod kuće.</span></h1>
+        <p class="intro">Domaća jela kuhana po tradicionalnim receptima. Na trećem spratu SCC-a, kad vam treba pravi ručak.</p>
+        <div class="actions"><a class="button" href="#meni">Pogledaj dnevni meni <span aria-hidden="true">↓</span></a><a class="line-link" href="#lokacija">Kako do nas <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <figure class="hero-photo"><picture><source media="(max-width: 700px)" srcset="assets/hero-small.webp"><img src="assets/hero.webp" alt="Zdjelica domaćeg graha uz somun, ilustracija bosanske kuhinje" width="1200" height="800" fetchpriority="high"></picture><figcaption>Ilustracija domaće kuhinje</figcaption></figure>
+    </section>
+    <div class="location-bar"><div class="wrap"><span>Sarajevo City Center</span><a href="#lokacija">Treći sprat · lokal 6 <span aria-hidden="true">↘</span></a></div></div>
+
+    <section class="wrap menu-section" id="meni" aria-labelledby="menu-title">
+      <div class="menu-info">
+        <p class="eyebrow">Ponuda</p><h2 id="menu-title">Dnevni meni</h2>
+        <p>Za današnja jela, cijene ili sastojke, pitajte osoblje prije narudžbe.</p>
+      </div>
+      <div class="menu-board">
+        <div id="menu-fallback" class="menu-fallback">
+          <h3>Šta se danas kuha?</h3>
+          <p>Današnji meni još nije objavljen. Nazovite lokal za aktuelnu ponudu.</p>
+          <a class="button" href="tel:+38761312280">Pitaj za današnju ponudu <span aria-hidden="true">↗</span></a>
+        </div>
+        <div id="menu-live" hidden>
+          <p id="menu-date" class="eyebrow"></p>
+          <ul id="menu-list" class="menu-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="kitchen">
+      <div class="wrap kitchen-grid">
+        <figure class="archive"><img src="assets/galerija.webp" alt="Prizori Food Gallery kuhinje i jela iz SCC galerije" width="600" height="419" loading="lazy"><figcaption>Fotografije iz SCC galerije</figcaption></figure>
+        <div class="kitchen-copy"><p class="eyebrow">Iz kuhinje</p><h2>Kuhano na<br>bosanski način.</h2><p>Food Gallery priprema domaću hranu po tradicionalnim receptima. Za konkretno jelo i informacije o alergenima možete pitati osoblje na pultu ili nazvati direktno.</p><a class="line-link" href="tel:+38761312280">Nazovi Food Gallery <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="wrap visit" id="lokacija" aria-labelledby="visit-title">
+      <div>
+        <p class="eyebrow">Lokacija</p><h2 id="visit-title">Vidimo se na trećem.</h2>
+        <p>Food Gallery je u gastro zoni Sarajevo City Centra. Potražite lokal broj 6 na trećem spratu.</p>
+        <div class="actions"><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sarajevo+City+Center%2C+Vrbanja+1%2C+Sarajevo">Pokreni navigaciju <span aria-hidden="true">↗</span></a><a class="line-link" href="https://scc.ba/bs/scc_mapa?flr=3#scroll">Karta trećeg sprata <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="visit-info"><dl><div><dt>Adresa</dt><dd>Vrbanja 1, Sarajevo</dd></div><div><dt>U centru</dt><dd>Treći sprat · lokal 6</dd></div><div><dt>Telefon</dt><dd><a href="tel:+38761312280">061 312 280</a></dd></div></dl>
+        <details class="map" id="map"><summary>Prikaži mapu SCC-a <span aria-hidden="true"></span></summary><div id="map-slot"></div><p><a href="https://www.openstreetmap.org/?mlat=43.85539&amp;mlon=18.40735#map=17/43.85539/18.40735">Otvori mapu u novom prikazu</a></p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><a class="logo" href="#vrh" aria-label="Food Gallery, nazad na početak">Food<span>Gallery</span></a><div><span>Demonstracija stranice</span><a href="https://scc.ba/bs/shop/72/food_gallery.html">SCC adresar</a><a href="urednik.html">Urednik menija</a></div></div></footer>
+</body>
+</html>

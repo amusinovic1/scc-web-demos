@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Urednik dnevnog menija — Food Gallery</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="urednik.js"></script>
+</head>
+<body>
+  <header class="wrap header editor-header"><a class="logo" href="./" aria-label="Food Gallery, javna stranica">Food<span>Gallery</span></a><a class="line-link header-phone" href="./#meni">Javni meni</a></header>
+  <main class="wrap editor">
+    <p class="eyebrow">Food Gallery · Za osoblje</p>
+    <h1>Urednik dnevnog menija</h1>
+    <p>Unesite jela i pregledajte kako će meni izgledati. Za javnu objavu preuzmite datoteku i zamijenite <code>dnevni-meni.json</code> u GitHub repozitoriju.</p>
+    <noscript><p>Za korištenje urednika uključite JavaScript.</p></noscript>
+    <form class="editor-form" hidden>
+      <label>Datum menija<input type="date" name="date" required></label>
+      <div id="editor-rows"></div>
+      <div class="actions"><button type="button" class="button secondary" id="add">Dodaj jelo</button><button class="button" type="submit">Prikaži pregled</button><button class="button secondary" type="button" id="download">Preuzmi meni</button></div>
+      <p class="editor-status" id="editor-status" role="status"></p>
+    </form>
+    <section class="menu-board editor-preview" aria-labelledby="preview-title" hidden><h3 id="preview-title">Pregled menija</h3><p id="preview-date"></p><ul class="menu-list" id="preview-list"></ul></section>
+    <template id="row-template">
+      <fieldset class="editor-row" aria-label="Jelo">
+        <label>Naziv jela<input name="name" maxlength="90" required></label>
+        <label>Cijena (KM)<input name="price" maxlength="7" inputmode="decimal" placeholder="Npr. 8,50" pattern="[0-9]{1,4}([.,][0-9]{1,2})?"></label>
+        <label>Napomena <small>(opcionalno)</small><input name="note" maxlength="160"></label>
+        <button type="button" class="button secondary remove">Ukloni jelo</button>
+      </fieldset>
+    </template>
+  </main>
+</body>
+</html>
