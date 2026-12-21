@@ -20,6 +20,7 @@ Demo stranice za poslovnice u Sarajevo City Centru. Zajednički katalog je u kor
 - [Butik Viva](https://amusinovic1.github.io/scc-web-demos/butik-viva/) · etaža −1
 - [Mobitel Studio Group](https://amusinovic1.github.io/scc-web-demos/mobitel-studio/) · etaža −1
 - [GameShop Creed](https://amusinovic1.github.io/scc-web-demos/gameshop-creed/) · etaža −1
+- [Hemijska čistiona Boos](https://amusinovic1.github.io/scc-web-demos/cistiona-boos/) · etaža −1
 
 GitHub Pages poslužuje statične datoteke iz grane `main`. Za lokalni pregled pokreni `python -m http.server 8000` iz korijena repozitorija.
 
