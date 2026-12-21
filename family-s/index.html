@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#491f2a">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Family S je porodična cvjećara u Sarajevo City Centeru. Buketi, aranžmani i cvijeće za vjenčanja. Nazovite za narudžbu i dostavu.">
+  <title>Family S | Cvjećara u Sarajevo City Centeru</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="vrh">
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <header class="masthead">
+    <div class="wrap topbar">
+      <a class="wordmark" href="#vrh" aria-label="Family S, početak"><span>Family <em>S</em></span><small>Cvjećara</small></a>
+      <nav aria-label="Glavna navigacija"><a href="#ponuda">Ponuda</a><a href="#narudzba">Narudžba</a><a href="#lokacija">Lokacija</a></nav>
+      <a class="top-call" href="tel:+38733652322">Nazovi <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="sadrzaj">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Porodična cvjećara · Sarajevo</p>
+          <h1 id="hero-title">Cvijeće koje<br><em>govori.</em></h1>
+          <p class="intro">Buketi za male i velike povode, aranžmani i cvijeće za vjenčanja. Pronađite nas u SCC-u ili dogovorite dostavu telefonom.</p>
+          <div class="actions"><a class="button rose" href="tel:+38733652322">Nazovi za narudžbu <span aria-hidden="true">↗</span></a><a class="underlink" href="#ponuda">Pogledaj ponudu <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <figure class="hero-photo">
+          <picture>
+            <source media="(max-width: 650px)" srcset="assets/hero-small.webp">
+            <img src="assets/hero.webp" width="1200" height="800" alt="Ilustrativni buket ruža i tamnocrvenih dalija u papiru s mašnom" fetchpriority="high">
+          </picture>
+          <figcaption>Ideja za buket · ilustracija</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap collection" id="ponuda" aria-labelledby="collection-title">
+      <div class="section-head">
+        <div><p class="eyebrow">Ponuda cvjećare</p><h2 id="collection-title">Za svaku <em>priliku.</em></h2></div>
+        <p>Birajte vrstu aranžmana i recite nam kome je namijenjen. Za konkretno cvijeće, cijenu i dostavu nazovite cvjećaru.</p>
+      </div>
+      <div class="offer-grid">
+        <article>
+          <img src="assets/buketi.webp" alt="Ideja za buket u bordo i breskvastim tonovima" width="600" height="660" loading="lazy">
+          <div class="offer-info"><h3>Buketi</h3><p>Za rođendane, godišnjice i spontana iznenađenja.</p><a class="underlink" href="#narudzba" data-kind="Buket">Upit za buket <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article>
+          <img src="assets/aranzmani.webp" alt="Ideja za cvjetni aranžman u keramičkoj zdjeli" width="600" height="660" loading="lazy">
+          <div class="offer-info"><h3>Aranžmani</h3><p>Cvijeće za poklon, svečani stol ili poseban prostor.</p><a class="underlink" href="#narudzba" data-kind="Cvjetni aranžman">Upit za aranžman <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article>
+          <img src="assets/vjencanja.webp" alt="Ideja za svadbeni buket od bijelih ruža i zelenila" width="600" height="660" loading="lazy">
+          <div class="offer-info"><h3>Vjenčanja</h3><p>Bidermajer i svečano cvijeće prema vašim željama.</p><a class="underlink" href="#narudzba" data-kind="Cvijeće za vjenčanje">Upit za vjenčanje <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+      <p class="caption">Prikazane fotografije služe kao inspiracija. Cvijeće zavisi od sezone i dostupnosti.</p>
+    </section>
+
+    <section id="narudzba" class="order-band" aria-labelledby="order-title">
+      <div class="wrap order-grid">
+        <div class="order-copy">
+          <p class="eyebrow">Narudžbe i dostava</p><h2 id="order-title">Cvijeće po<br><em>vašoj želji.</em></h2>
+          <p>Pripremite detalje za poziv. Cijenu, dostupnost i vrijeme dostave potvrdit ćete s cvjećarom telefonom.</p>
+          <a class="button solid" href="tel:+38733652322">033 652 322 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="order-panel" hidden>
+          <form id="order-form">
+            <div class="fields">
+              <label>Šta želite naručiti?<select name="kind" id="kind" required><option value="" selected disabled>Odaberite vrstu</option><option>Buket</option><option>Cvjetni aranžman</option><option>Cvijeće za vjenčanje</option></select></label>
+              <label>Za koji povod? <small>(opcionalno)</small><input name="occasion" maxlength="80" placeholder="Npr. rođendan"></label>
+              <label>Za koji datum? <small>(opcionalno)</small><input type="date" name="date"></label>
+              <label>Budžet u KM <small>(opcionalno)</small><input name="budget" type="number" inputmode="decimal" min="1" step="0.01" placeholder="Npr. 60"></label>
+            </div>
+            <fieldset><legend>Kako želite preuzeti cvijeće?</legend><label><input type="radio" name="handover" value="Preuzimanje u SCC-u" checked> Preuzimanje u SCC-u</label><label><input type="radio" name="handover" value="Dostava na adresu"> Dostava na adresu</label></fieldset>
+            <label class="wishes">Željene boje ili cvijeće <small>(opcionalno)</small><textarea name="notes" rows="2" maxlength="260" placeholder="Npr. pastelne boje i ruže"></textarea></label>
+            <button class="button solid" type="submit">Pripremi upit za poziv <span aria-hidden="true">↘</span></button>
+          </form>
+          <div id="draft" class="draft" hidden>
+            <label for="draft-text">Detalji za poziv</label>
+            <textarea readonly id="draft-text" rows="5"></textarea>
+            <div class="actions"><a class="button solid" href="tel:+38733652322">Nazovi cvjećaru <span aria-hidden="true">↗</span></a><button class="underlink" type="button" id="copy">Kopiraj upit</button></div>
+            <p role="status" id="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap location" id="lokacija" aria-labelledby="location-title">
+      <figure class="shop"><img src="assets/logo-scc.webp" alt="Logo cvjećare Family S iz SCC adresara" width="600" height="285" loading="lazy"></figure>
+      <div class="visit">
+        <p class="eyebrow">Od 2008. godine</p><h2 id="location-title">Vidimo se <em>u&nbsp;SCC‑u.</em></h2>
+        <dl><div><dt>Adresa</dt><dd>Vrbanja 1, Sarajevo</dd></div><div><dt>U centru</dt><dd>Etaža −1 · lokal 15</dd></div><div><dt>Radno vrijeme SCC shoppinga</dt><dd>Pon–sub 10:00–22:00<br>Nedjeljom zatvoreno</dd></div></dl>
+        <div class="actions"><a class="button solid" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sarajevo+City+Center%2C+Vrbanja+1%2C+Sarajevo">Pokreni navigaciju <span aria-hidden="true">↗</span></a><a class="underlink" href="https://scc.ba/bs/scc_mapa?flr=-1#scroll">Karta etaže −1 <span aria-hidden="true">↗</span></a></div>
+        <details class="map" id="map"><summary>Prikaži mapu SCC-a <span aria-hidden="true"></span></summary><div id="map-slot"></div><p><a href="https://www.openstreetmap.org/?mlat=43.85539&amp;mlon=18.40735#map=17/43.85539/18.40735">Otvori mapu u novom prikazu</a></p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="wordmark" href="#vrh" aria-label="Family S, nazad na početak"><span>Family <em>S</em></span><small>Cvjećara</small></a><div><a href="https://scc.ba/bs/shop/141/family_s_flower_shop.html">SCC adresar</a><a href="tel:+38733652322">033 652 322</a><span>Demonstracija stranice</span></div></div></footer>
+</body>
+</html>
