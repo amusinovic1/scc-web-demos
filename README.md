@@ -18,6 +18,7 @@ Demo stranice za poslovnice u Sarajevo City Centru. Zajednički katalog je u kor
 - [OKO Loccole](https://amusinovic1.github.io/scc-web-demos/oko-loccole/) · prvi sprat
 - [Pashalook](https://amusinovic1.github.io/scc-web-demos/pashalook/) · drugi sprat
 - [Butik Viva](https://amusinovic1.github.io/scc-web-demos/butik-viva/) · etaža −1
+- [Mobitel Studio Group](https://amusinovic1.github.io/scc-web-demos/mobitel-studio/) · etaža −1
 
 GitHub Pages poslužuje statične datoteke iz grane `main`. Za lokalni pregled pokreni `python -m http.server 8000` iz korijena repozitorija.
 
