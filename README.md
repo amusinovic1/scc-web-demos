@@ -11,6 +11,7 @@ Demo stranice za poslovnice u Sarajevo City Centru. Zajednički katalog je u kor
 - [Family S](https://amusinovic1.github.io/scc-web-demos/family-s/) · etaža −1
 - [Food Gallery](https://amusinovic1.github.io/scc-web-demos/food-gallery/) · treći sprat
 - [Madam’Choco](https://amusinovic1.github.io/scc-web-demos/madam-choco/) · treći sprat
+- [Kiss Kiss Coffee & Tea Bar](https://amusinovic1.github.io/scc-web-demos/kiss-kiss/) · drugi sprat
 
 GitHub Pages poslužuje statične datoteke iz grane `main`. Za lokalni pregled pokreni `python -m http.server 8000` iz korijena repozitorija.
 
