@@ -22,6 +22,7 @@ Demo stranice za poslovnice u Sarajevo City Centru. Zajednički katalog je u kor
 - [GameShop Creed](https://amusinovic1.github.io/scc-web-demos/gameshop-creed/) · etaža −1
 - [Hemijska čistiona Boos](https://amusinovic1.github.io/scc-web-demos/cistiona-boos/) · etaža −1
 - [Express Change](https://amusinovic1.github.io/scc-web-demos/express-change/) · prizemlje
+- [Nargila Shop Coco](https://amusinovic1.github.io/scc-web-demos/nargila-shop-coco/) · etaža −1
 
 GitHub Pages poslužuje statične datoteke iz grane `main`. Za lokalni pregled pokreni `python -m http.server 8000` iz korijena repozitorija.
 
