@@ -23,6 +23,7 @@ Demo stranice za poslovnice u Sarajevo City Centru. Zajednički katalog je u kor
 - [Hemijska čistiona Boos](https://amusinovic1.github.io/scc-web-demos/cistiona-boos/) · etaža −1
 - [Express Change](https://amusinovic1.github.io/scc-web-demos/express-change/) · prizemlje
 - [Nargila Shop Coco](https://amusinovic1.github.io/scc-web-demos/nargila-shop-coco/) · etaža −1
+- [Quraishi](https://amusinovic1.github.io/scc-web-demos/quraishi/) · drugi sprat
 
 GitHub Pages poslužuje statične datoteke iz grane `main`. Za lokalni pregled pokreni `python -m http.server 8000` iz korijena repozitorija.
 
